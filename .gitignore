@@ -1,0 +1,6 @@
+/target
+/.venv
+/data
+/pytorch_training/assets
+/pytorch_training/checkpoints
+/pytorch_training/logs
