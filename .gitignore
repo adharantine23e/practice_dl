@@ -1,4 +1,4 @@
-/target
+/rust_training/target
 /.venv
 /data
 /pytorch_training/assets
